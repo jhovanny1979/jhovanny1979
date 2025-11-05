@@ -1,16 +1,16 @@
 ## Hi there 👋
 
-<!--
-**jhovanny1979/jhovanny1979** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+: About Me
+📍 Location: Bogotá, Colombia 🇨🇴
+📧 Email: jhovannyd@gmail.com
 
-Here are some ideas to get you started:
+### Vias de contaco
+[![Website](https://img.shields.io/badge/bitram.co-up-green?style=for-the-badge)]()
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![GitHub commit activity](https://img.shields.io/github/commit-activity/w/jhovanny1979/miprimerrepo)
+
+
+
+
+
+
